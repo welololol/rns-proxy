@@ -1,8 +1,6 @@
 # rns-proxy
 
-> **Disclaimer:** This project is relatively new and may have security issues especially when run as a server, make sure to firewall your network
->
-> This project may be incompatiable with older versions of itself as it is still being currently developed
+> I remade this whole thing in python using the reticulum standard library bits and added some nice features here, https://github.com/welololol/rnsip that you should probably use instead
 >
 > Also this projects uses Links as the base communication instead of Channels, meaning that if a link your path is at all lossy (like a lora connection), your tcpstream will be corrupted. I can't really don't anything about that until a decent rust port comes around that actually implements reticulum properly
 
